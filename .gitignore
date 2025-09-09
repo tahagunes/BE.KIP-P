@@ -1,0 +1,36 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.vs/
+.idea/
+
+# User secrets and sensitive data
+appsettings.Production.json
+appsettings.Staging.json
+*.secrets.json
+.env
+.env.local
+.env.production
+.env.staging
+
+# Application specific
+decisionfiles/
+Logs/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary files
+*.tmp
+*.temp
+*.log
